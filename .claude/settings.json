@@ -2,6 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
     "PAI_DIR": "/Users/vlima/.claude/PAI",
+    "LIFEOS_DIR": "/Users/vlima/.claude/LIFEOS",
+    "LIFEOS_CONFIG_DIR": "/Users/vlima/.config/LIFEOS",
     "PROJECTS_DIR": "/Users/vlima/Documents/projects",
     "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "80000",
     "BASH_DEFAULT_TIMEOUT_MS": "600000",
@@ -1435,17 +1437,17 @@
     }
   },
   "counts": {
-    "skills": 66,
-    "skillsPublic": 66,
+    "skills": 77,
+    "skillsPublic": 77,
     "skillsPrivate": 0,
-    "workflows": 321,
-    "hooks": 22,
-    "signals": 457,
+    "workflows": 376,
+    "hooks": 53,
+    "signals": 464,
     "files": 0,
-    "work": 115,
-    "sessions": 1222,
+    "work": 118,
+    "sessions": 1230,
     "research": 1,
-    "ratings": 1862,
-    "updatedAt": "2026-07-30T11:25:34.701Z"
+    "ratings": 1877,
+    "updatedAt": "2026-08-03T20:56:35.093Z"
   }
 }
