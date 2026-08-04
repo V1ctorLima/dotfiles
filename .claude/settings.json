@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
-    "PAI_DIR": "/Users/vlima/.claude/PAI",
+    "PAI_DIR": "/Users/vlima/.claude/LIFEOS",
     "LIFEOS_DIR": "/Users/vlima/.claude/LIFEOS",
     "LIFEOS_CONFIG_DIR": "/Users/vlima/.config/LIFEOS",
     "PROJECTS_DIR": "/Users/vlima/Documents/projects",
@@ -618,7 +618,7 @@
   ],
   "statusLine": {
     "type": "command",
-    "command": "$PAI_DIR/statusline-command.sh"
+    "command": "$LIFEOS_DIR/LIFEOS_StatusLine.sh"
   },
   "spinnerVerbs": {
     "mode": "replace",
@@ -1265,14 +1265,6 @@
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": false,
   "autoCompactThreshold": 83,
-  "loadAtStartup": {
-    "_docs": "Files force-loaded into session context at startup by LoadContext.hook.ts. Paths relative to PAI_DIR. Injected as <system-reminder> blocks.",
-    "files": [
-      "PAI/AISTEERINGRULES.md",
-      "PAI/USER/AISTEERINGRULES.md",
-      "PAI/USER/PROJECTS/PROJECTS.md"
-    ]
-  },
   "dynamicContext": {
     "_docs": "Dynamic context sections injected by LoadContext.hook.ts at session start. Set to false to disable.",
     "relationshipContext": true,
