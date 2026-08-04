@@ -103,10 +103,6 @@
           {
             "type": "command",
             "command": "/Users/vlima/.claude/hooks/ContextReduction.hook.sh"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/ContextReduction.hook.sh"
           }
         ]
       },
@@ -252,10 +248,6 @@
           },
           {
             "type": "command",
-            "command": "$HOME/.claude/hooks/ISASync.hook.ts"
-          },
-          {
-            "type": "command",
             "command": "$HOME/.claude/hooks/CheckpointPerISC.hook.ts",
             "timeout": 30
           },
@@ -279,10 +271,6 @@
             "command": "/Users/vlima/.claude/hooks/ISASync.hook.ts",
             "timeout": 10,
             "async": true
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/ISASync.hook.ts"
           },
           {
             "type": "command",
@@ -393,27 +381,11 @@
           },
           {
             "type": "command",
-            "command": "$HOME/.claude/hooks/WorkCompletionLearning.hook.ts"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/SessionCleanup.hook.ts"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/UpdateCounts.hook.ts"
-          },
-          {
-            "type": "command",
             "command": "$HOME/.claude/hooks/MemoryHealthGate.hook.ts"
           },
           {
             "type": "command",
             "command": "$HOME/.claude/hooks/DocIntegrity.hook.ts"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/IntegrityCheck.hook.ts"
           }
         ]
       }
@@ -480,14 +452,6 @@
           },
           {
             "type": "command",
-            "command": "$HOME/.claude/hooks/KittyEnvPersist.hook.ts"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/LoadContext.hook.ts"
-          },
-          {
-            "type": "command",
             "command": "bun $HOME/.claude/LIFEOS/TOOLS/FreshnessCache.ts --quiet",
             "timeout": 5,
             "async": true
@@ -515,10 +479,6 @@
           {
             "type": "command",
             "command": "/Users/vlima/.claude/hooks/DocIntegrity.hook.ts"
-          },
-          {
-            "type": "command",
-            "command": "$HOME/.claude/hooks/LastResponseCache.hook.ts"
           },
           {
             "type": "command",
