@@ -107,6 +107,27 @@ if command -v mise &> /dev/null; then
   eval "$(mise activate zsh)"
 fi
 
+# Dead-cwd guard: if the directory this shell sits in gets deleted/recreated
+# (e.g. ~/Documents/projects rebuilt while a tab was inside), re-anchor onto
+# the live path before mise's hooks resolve the cwd and spam:
+# "mise WARN Current directory does not exist or is not accessible"
+_cwd_guard() {
+  [[ -x /bin/pwd ]] || return 0
+  /bin/pwd >/dev/null 2>&1 && return 0
+  local old=$PWD
+  if builtin cd -- "$old" 2>/dev/null && /bin/pwd >/dev/null 2>&1; then
+    print -r -- "cwd-guard: re-anchored to $PWD"
+  else
+    builtin cd -- "$HOME"
+    print -r -- "cwd-guard: $old is gone, moved to $HOME"
+  fi
+}
+typeset -ag precmd_functions
+if [[ -z "${precmd_functions[(r)_cwd_guard]+1}" ]]; then
+  # prepend (like mise does) so the guard heals the cwd before mise's precmd hook runs
+  precmd_functions=( _cwd_guard ${precmd_functions[@]} )
+fi
+
 # Note: We use Oh My Posh instead of Starship (configured above in prompt section)
 
 # fzf (fuzzy finder)
@@ -152,3 +173,11 @@ alias ch='claude --chrome'
 alias gb='github'
 alias co='code'
 alias q='cd ~/Documents/projects'
+# bun completions
+[ -s "/Users/vlima/.bun/_bun" ] && source "/Users/vlima/.bun/_bun"
+
+# Load ~/.zshrc (home config)
+[ -f "$HOME/.zshrc" ] && source "$HOME/.zshrc"
+
+# opencode
+export PATH=/Users/vlima/.opencode/bin:$PATH
